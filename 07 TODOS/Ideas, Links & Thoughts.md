@@ -2211,3 +2211,9 @@ To help narrow down the ideal option, tell me a bit more about your methodology:
 [12] [https://wos-journal.info](https://wos-journal.info/journalid/7018)
 
 [13] [https://www.mdpi.com](https://www.mdpi.com/2504-446X/6/11/334)
+
+
+----
+
+Ying Wang - https://scholar.google.com/citations?user=hIRaRSwAAAAJ&hl=en  - TO Look OUT
+https://sites.google.com/stevens.edu/macclab/members?authuser=0
