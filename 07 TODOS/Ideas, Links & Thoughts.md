@@ -9,6 +9,16 @@
 > - **2025**: moved here; the 2025 tasks themselves are in [[2025 Todos]].
 > - **2026 / 2027**: copied here verbatim with line numbers; the original monthly files were not changed.
 
+
+thesis statement 
+Whole argument one or two sentences 
+position  helps one can argue against 
+
+TOPIC + POSITION + REASON - anchor and someone can argue about 
+
+states a fact and not the problem 
+
+
 ## 2025
 
 > Moved here from the 2025 task files (now merged into [[2025 Todos]]).
