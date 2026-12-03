@@ -17,6 +17,7 @@ position  helps one can argue against
 TOPIC + POSITION + REASON - anchor and someone can argue about 
 
 states a fact and not the problem 
+Why are backed up 
 
 
 ## 2025
